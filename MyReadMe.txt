@@ -1,0 +1,3 @@
+This is my fist attempt to work with GitHub.
+
+I just have created this text file. Let mw check what and how it be...
